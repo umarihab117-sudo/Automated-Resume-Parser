@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Result Of Resume Parsing</title>
+        <style>
+            h1{
+                font-family: 'Courier New', Courier, monospace;
+                font-size: larger;
+                font-style: italic;
+                color: blueviolet;
+                padding: 50px;
+                border:2px solid;
+                text-align: center;
+                height:15px;
+                width:auto;
+            }
+            
+        </style>
+    </head>
+    <body>
+        <h1 class=>Resume Analysis Result</h1>
+
+        <h2>Candidate Name</h2>
+        <p>{{data.name}}</p>
+
+        <h2>Email</h2>
+        <p>{{data.email| join(",")}}</p>
+
+        <h2>Mobile No</h2>
+        <p>{{data.mobile| join(",")}}</p>
+
+        <h2>Skill</h2>
+        <p>{{data.skills| join(",")}}</p>
+
+        <h2>Education</h2>
+        <p>{{data.education| join(",")}}</p>
+    </body>
+    <br/>
+    <a href="/">Back to Home Page</a>
+</html>

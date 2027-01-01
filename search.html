@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Search Records</title>
+        <style>
+            h1{
+                font-family: 'Courier New', Courier, monospace;
+                font-size: larger;
+                font-style: italic;
+                color: blueviolet;
+                padding: 50px;
+                border:2px solid;
+                text-align: center;
+                height:15px;
+                width:auto;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Search Candidates</h1>
+        <form action="/search" method="post">
+            <label>Choose Search type:</label>
+            <select name="choice">
+                <option value="all">Search all records</option>
+                <option value="name">Search by name</option>
+                <option value="email">Search by email</option>
+                <option value="skills">Search by skill</option>
+            </select>
+            <br/>
+            <input type="text" name="value" placeholder="Enter Search value">
+            <button type="submit">Search</button>
+        </form>
+        <br/>
+        <a href="/">Back to Home Page</a>
+    </body>
+</html>

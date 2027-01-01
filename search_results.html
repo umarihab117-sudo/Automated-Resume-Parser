@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Search Results</title>
+        <style>
+             h1{
+                font-family: 'Courier New', Courier, monospace;
+                font-size: larger;
+                font-style: italic;
+                color: blueviolet;
+                padding: 50px;
+                border:2px solid;
+                text-align: center;
+                height:15px;
+                width:auto;
+            }
+            
+        </style>
+    </head>
+    <body>
+        <h1>Search Results</h1>
+        {% if results %}
+            {% for Candidate in results %}
+                <h2>Record:{{results.index(Candidate)}}</h2>
+                <h2>Name</h2>
+                <p>{{Candidate[1]}}</p>
+
+                <h2>Email</h2>
+                <p>{{Candidate[2]}}</p>
+
+                <h2>Mobile No</h2>
+                <p>{{Candidate[3]}}</p>
+
+                <h2>Education</h2>
+                <p>{{Candidate[4]}}</p>
+
+                <h2>Skills</h2>
+                <p>{{Candidate[5]}}</p>
+            {% endfor %}
+        {% else %}
+            <P> no records found </P>
+        {% endif %}
+        <br/>
+        <a href="/search">Search again</a>
+        <br/>
+        <a href="/">Back to Home Page</a>
+    </body>
+</html>
