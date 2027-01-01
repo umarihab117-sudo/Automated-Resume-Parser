@@ -1,0 +1,28 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Private configuration
+.env
+
+# Uploaded resumes
+uploads/
+PDF/
+*.pdf
+*.docx
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE files
+.vscode/
+
+# Log files
+*.log
